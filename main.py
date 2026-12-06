@@ -15,6 +15,8 @@ LINE = f"{SCENE} {SHOCK}."
 
 assert 1 <= len(LINE) <= 140, f"entry must be 1-140 chars, got {len(LINE)}"
 assert "\n" not in LINE, "entry must be a single line"
+assert LINE == LINE.strip(), "entry must not start or end with whitespace"
+assert LINE.endswith("it."), "the scene must close on the unreadable price board"
 
 
 def main() -> None:
